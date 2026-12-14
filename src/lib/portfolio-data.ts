@@ -148,7 +148,7 @@ export const contact = {
   github: "https://github.com/omsharma1905",
   linkedin: "https://www.linkedin.com/in/om-sharma1905/",
   twitter: "https://x.com/bugdev01",
-  resume: "/resume.pdf",
+  resume: "/OmSharma.pdf",
 };
 
 export const navItems = [
